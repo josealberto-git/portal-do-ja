@@ -1,0 +1,20 @@
+portal-do-jose
+│
+├── index.html
+│
+├── css
+│   └── style.css
+│
+├── js
+│   └── script.js
+│
+├── paginas
+│   ├── jogos.html
+│   ├── lego.html
+│   └── arduino.html
+│
+├── jogos
+│   ├── jogo1.html
+│   └── jogo2.html
+│
+└── imagens
